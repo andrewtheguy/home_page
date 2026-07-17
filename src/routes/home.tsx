@@ -58,17 +58,17 @@ export default function Home() {
         <h2 className="section-title">Things I build</h2>
         <div className="projects">
           <a
-            href="https://kuvi.app/"
+            href="https://kuvi.dev/"
             className="card project-card"
             rel="external noreferrer"
             target="_blank"
           >
             <h2>
-              kuvi.app <span className="project-arrow">↗</span>
+              kuvi.dev <span className="project-arrow">↗</span>
             </h2>
             <p>
               A collection of open-source web apps and native utilities I build and actively
-              use as productivity tools. Browse them all at kuvi.app.
+              use as productivity tools. Browse them all at kuvi.dev.
             </p>
           </a>
           <a
