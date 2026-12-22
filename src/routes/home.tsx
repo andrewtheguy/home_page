@@ -58,20 +58,6 @@ export default function Home() {
         <h2 className="section-title">Things I build</h2>
         <div className="projects">
           <a
-            href="https://kuvi.dev/"
-            className="card project-card"
-            rel="external noreferrer"
-            target="_blank"
-          >
-            <h2>
-              kuvi.dev <span className="project-arrow">↗</span>
-            </h2>
-            <p>
-              A collection of open-source web apps and native utilities I build and actively
-              use as productivity tools. Browse them all at kuvi.dev.
-            </p>
-          </a>
-          <a
             href="https://flexaccess.dev/"
             className="card project-card"
             rel="external noreferrer"
@@ -81,8 +67,25 @@ export default function Home() {
               flexaccess.dev <span className="project-arrow">↗</span>
             </h2>
             <p>
-              Open-source tunneling and VPN utilities for reaching private networks — no
-              public IP, no open ports, no port forwarding. Home of ezvpn and flextunnel.
+              Open-source tools for reaching private networks through a server with no public IP,
+              open port, or port forwarding. Home of ezvpn, a VPN for whole subnets, and
+              flextunnel, a rootless tunnel for TCP services, on Linux, macOS, Windows, iOS, and
+              Android.
+            </p>
+          </a>
+          <a
+            href="https://zdesk.dev/"
+            className="card project-card"
+            rel="external noreferrer"
+            target="_blank"
+          >
+            <h2>
+              zdesk.dev <span className="project-arrow">↗</span>
+            </h2>
+            <p>
+              Access your Windows, Mac, and Linux desktops from a browser on a computer, phone, or
+              tablet. zDesk is an open-source, self-hosted gateway that needs no browser extension
+              or separate client. Linux wlroots desktops connect through wlshare.
             </p>
           </a>
         </div>
