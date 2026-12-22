@@ -1,10 +1,9 @@
 // Flattens prerendered `<route>/index.html` files into sibling `<route>.html`
-// files so Cloudflare Pages serves clean URLs WITHOUT a trailing slash.
+// files, the shape of the canonical/og:url/sitemap URLs (no trailing slash), so
+// `about.html` is served at `/about` by Cloudflare and by `npm run preview` alike.
 //
-// Cloudflare Pages derives trailing-slash canonicalization from the asset
-// layout: `about/index.html` makes `/about` redirect to `/about/`, while
-// `about.html` makes `/about/` redirect to `/about`. We prerender the latter
-// shape here to match the canonical/og:url/sitemap URLs (no trailing slash).
+// It also deletes React Router's `__spa-fallback.html`: Cloudflare falls back to
+// `404.html`, so the blank page would only be found by crawlers.
 //
 // Run as part of `npm run build` (after `react-router build`).
 
@@ -36,3 +35,6 @@ async function flatten(dir, relative = "") {
 }
 
 await flatten(CLIENT_DIR);
+
+await rm(join(CLIENT_DIR, "__spa-fallback.html"));
+console.log("Removed __spa-fallback.html");

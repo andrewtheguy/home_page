@@ -12,6 +12,7 @@ dist
 dist-ssr
 build
 .react-router
+.wrangler
 *.local
 
 # Editor directories and files
